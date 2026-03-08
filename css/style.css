@@ -1,435 +1,297 @@
-@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;500;600;700;800;900&family=El+Messiri:wght@500&display=swap');
-*{
-    padding:0;
-    margin:0;
-}
-body{
-    font-family: 'Cairo', sans-serif;
-}
-header{
-    background-image: url(../image/bg.jpg);
-    background-size:cover;
-    background-position: center;
-}
-header .overlay{
-    background: linear-gradient( to right, rgba(46, 178, 181, 0.8), rgba(197, 203, 50, 0.8)) ;
-    min-height: 100vh;
-}
-nav.navbar{
-    z-index:15;
-}
-nav.navbar .navbar-brand img{
-    width:80%;
-}
-nav.navbar .navbar-nav .nav-item a.nav-link{
-    font-size: 16px;
-    color:#e8e8e8;
-    padding: 0px 16px;
-    transition: all 0.5 ease;
-    line-height: 40px;
-}
-nav.navbar .navbar-nav .nav-item a.nav-link:hover,nav.navbar .navbar-nav .nav-item a.nav-link.active{
-    background-color: #e8e8e8;;
-    color:#16aeca;
+:root {
+  --bg: #0a0d16;
+  --bg-alt: #10172a;
+  --text: #e6e9f2;
+  --muted: #aab2c8;
+  --accent: #7c8bff;
+  --accent-2: #4de2c5;
+  --card: rgba(255, 255, 255, 0.05);
+  --border: rgba(255, 255, 255, 0.12);
+  --shadow: 0 20px 45px rgba(0, 0, 0, 0.3);
 }
 
-/*need more focus*/
-nav.navbar.noTransparrent {
-    background-color: #fff;
-    border: 1px solid #eee;
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
-nav.navbar.noTransparrent .nav-item a.nav-link {
-    color: #16aeca;
+html {
+  scroll-behavior: smooth;
 }
 
-nav.navbar.noTransparrent .navbar-nav .nav-item a.nav-link:hover,
-nav.navbar.noTransparrent .navbar-nav .nav-item a.nav-link.active {
-    color: #dae413;
-    background-color: #16aeca;
+body {
+  font-family: "Inter", sans-serif;
+  background: radial-gradient(circle at 20% 0%, #1b2340 0%, var(--bg) 45%), var(--bg);
+  color: var(--text);
+  line-height: 1.7;
 }
 
-nav.navbar.noTransparrent button.navbar-toggler {
-    color: #16aeca;
-}
-/*!! focus*/
-header .overlay .carousel .carousel-item {
-    min-height: 100vh;
-    position: relative;
+.container {
+  width: min(1120px, 92%);
+  margin: 0 auto;
 }
 
-header .overlay .carousel .carousel-item .carousel-content {
-    position: absolute;
-    top: 40%;
-    right: 15%;
-    left: 15%;
-    text-align: center;
-    z-index: 10;
+.section {
+  padding: 5rem 0;
 }
 
-header .overlay .carousel .carousel-item .carousel-content h2 {
-    font-size: 40px;
-    line-height: 52px;
-    margin-bottom: 60px;
-    color: #fff;
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(10, 13, 22, 0.8);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
 }
 
-header .overlay .carousel .carousel-item .carousel-content a {
-    padding: 13px 47px;
-    background-color: #16aeca;
-    color: #fff;
-    font-size: 18px;
-    border-radius: 30px;
-    text-decoration: none;
-    transition: all 0.5s ease;
+.nav {
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
 }
 
-header .overlay .carousel .carousel-item .carousel-content a:hover {
-    background-color: #dae413;
-    color: #555;
+.logo {
+  color: var(--text);
+  font-weight: 800;
+  font-size: 1.3rem;
+  text-decoration: none;
 }
 
-
-section.services {
-    padding: 80px 0;
-    min-height: 700px;
-}
-section.services .services-title h3{
-    font-size:40px;
-    color:#070c0c;
-    margin-bottom:50px;
-}
-section.services .card{
-    height: 330px;
-    padding: 50px;
-    margin-bottom: 50px;
-    transition: all 1s ease-in-out;
-}
-section.services .card .card-img {
-    margin-bottom: 45px;
+.logo span {
+  color: var(--accent-2);
 }
 
-
-/*زيادة طول الكرت*/
-section.services .card:hover {
-    height: 400px;
-}
-section.services .card .card-block h4 {
-    font-size: 24px;
-    color: #070c0c;
-    margin-bottom: 25px;
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.2rem;
 }
 
-section.services .card .card-block p {
-    font-size: 15px;
-    line-height: 21px;
-    color: #919191;
-    opacity: 0;
-    transition: all 1.5s ease;
-}
-section.services .card:hover .card-block p {
-    opacity: 1;
-}
-section.gallery .gallery-title h3 {
-    font-size: 40px;
-    color: #070c0c;
-    margin-bottom: 60px;
+.nav-links a {
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.25s ease;
 }
 
-section.gallery .gallery-work a.gallery-link{
-    position:relative;
-   display: block;
-}
-section.gallery .gallery-work .gallery-link img{ 
-    width:100%;
-}
-section.gallery .gallery-work .gallery-link .gallery-hover{
-    position:absolute;
-    width:90%;
-    height: 90%;
-    top:5%;
-    left:5%;
-    background-color: rgba(22, 174, 202, 0.9);
-    color:#fff;
-    opacity:0;
-    z-index: 5;
-    transition: all 0.5s ease;
-   }
-
-  section.gallery .gallery-work .gallery-link .gallery-hover i{
-    position:absolute;
-    bottom:50%;
-    right:50%;
-    font-size: 36px;
-    transform: translate(50%, 50%);
-
-  }
-  section.gallery .gallery-work a.gallery-link:hover .gallery-hover{
-    opacity:1;
-  }
-
-
-
-  /*overlay/* بناء هيكلية طبقة تفاصيل العمل*/
-  section.gallery .gallery-work .gallery-overlay{
-    background-color: rgba(0,0,0,0.9);
-    position:fixed;
-    right:0;
-    top:0;
-    width:100%;
-    height:100vh;
-    z-index:30;
-    padding:5% 10%;
-    opacity:0;
-    margin-top: -100vh;
-    transition: all 1s ease;
-  }
-  section.gallery .gallery-work .gallery-overlay:target{
-    opacity:1;
-    margin-top:0;
-  }
-  section.gallery .gallery-work .gallery-overlay img{
-    width:100%;
-  }
-  section.gallery .gallery-overlay .overlay-text{
-  margin-top: 10%;
-  }
-  section.gallery .gallery-overlay .overlay-text h4{
-     font-size:36px;
-     color: #16aeca;
-     margin-bottom: 30px;
-  }
-  section.gallery .gallery-overlay .overlay-text ul{
-    padding:20px;
-    margin-bottom: 20px;
-    border-bottom: 1px solid #efefef;
-  }
-  section.gallery .gallery-overlay .overlay-text .list-inline li a{
-    color:#555;
-   text-decoration: none;
-    font-family: sans-serif;
-  }
-  section.gallery .gallery-overlay .overlay-text p{
-    color: #919191;
-    font-size: 24px;
-    margin-bottom: 50px;
-    line-height: 33px;
-  }
-  section.gallery .gallery-overlay .overlay-text a.btn{
-    background-color:#16aeca;
-    color:#fff;
-    border-radius: 25px;
-    padding: 0px 30px;
-    border:0;
-    line-height: 50px;
-  }
-  section.gallery .gallery-overlay .overlay-text a.close{
-    position:absolute;
-    top:4%;
-    left:10%;
-    color: #16aeca;
-    font-size: 30px;
-    font-weight: bold;
-    text-decoration:none;
-  }
-
-  /*static قسم الاحصائيات*/
-  
-  section.statistics{
-    background-image: url(../image/bg2.jpg);
-    background-position: center;
-    background-size: cover;
-    background-attachment: fixed;
-  }
-  section.statistics .overlayer{
-    background-color:rgba(22, 174, 202, 0.8);
-    padding: 101px 0 140px;
-  }
-  section.statistics .overlayer .count{
-    font-size:40px;
-    color:#fff;
-    margin:50px 0 30px;
-    font-weight: bold;
-  }
-  section.statistics .overlayer .counter{
-    font-size:18;
-    color: #85ecff;
-   line-height: 2px;
-  }
-  section.contacts {
-    padding:100px 0 60px;
-
-  }
-
-  /*قسم التواصل والخريطة*/
-section.contacts .map iframe{
-    width: 90%;
-    height:200px;
-}
-section.contacts .contact-addresses h4 {
-    font-size: 24px;
-    color: #181c1c;
-    margin-bottom: 40px;
-}
-section.contacts .contact-addresses ul{
-    list-style: none;
-    padding: 0;
-}
-section.contacts .contact-addresses ul li {
-    color: #16aeca;
-    font-size: 18px;
-    line-height: 25px;
-    margin-bottom: 25px;
-}
-section.contacts .contact-addresses li address{
-    display: inline;
-    
+.nav-links a:hover {
+  color: var(--text);
 }
 
+.nav-toggle {
+  display: none;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font-size: 1.5rem;
+}
 
-/*قسم الادخال*/
+.hero {
+  min-height: calc(100vh - 72px);
+  display: grid;
+  place-items: center;
+}
 
-section.contacts .contact-text {
-    margin: 60px auto 22px;
+.hero-content h1 {
+  font-size: clamp(2rem, 5vw, 3.8rem);
+  line-height: 1.1;
+  margin: 0.6rem 0;
 }
-section.contacts .contact-text h3{
-    color:#181c1c;
-    font-size: 24x;
-    margin-bottom: 24px;
-    font-weight: bold;
+
+.hero-content h2 {
+  color: var(--accent-2);
+  font-weight: 600;
+  margin-bottom: 1rem;
 }
-section.contacts .contact-form {
-width:60%; /*عرض النموذج فشاشه*/
-margin: auto; /*توسيط النموذج*/
+
+.eyebrow {
+  color: var(--muted);
 }
-section.contacts .contact-form input,section.contacts .contact-form textarea{
-    background-color: #f7f7f7;
-    color:#5c5c5c;
-    border:2px solid #ececec;
-    font-size: 15px;
-    text-align: right;
+
+.hero-text {
+  max-width: 680px;
+  color: var(--muted);
 }
-section.contacts .contact-form button{
-    padding:10px 30px;
-    font-size:15px;
-    background-color: #16aeca;
-    color: #fff;
-    width:auto;
-    margin-right: 12px;
-    border-radius: 3px;
+
+.hero-actions {
+  margin-top: 1.8rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
 }
-footer.footer {
-    padding:73px;
-    background-color:#171717;
+
+.btn {
+  display: inline-block;
+  border-radius: 999px;
+  padding: 0.75rem 1.2rem;
+  text-decoration: none;
+  border: 1px solid transparent;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+  font-weight: 600;
+  cursor: pointer;
 }
-footer.footer .top-footer h5{
-    font-size:18;
-    color: #16aeca;
-    margin-bottom: 60px;
-    line-height: 21px;
-    position: relative;
+
+.btn:hover {
+  transform: translateY(-2px);
 }
-footer.footer .top-footer h5::after{
-    content:"";
-    position:absolute;
-    bottom:-18px;
-    right:0;
-    width:35px;
-    height: 2px;
-    background-color:#5c5c5c;
+
+.btn-primary {
+  background: linear-gradient(120deg, var(--accent), #98a2ff);
+  color: #fff;
+  box-shadow: 0 12px 25px rgba(124, 139, 255, 0.35);
 }
-footer.footer .top-footer .about-us p{
-    font-size:15px;
-    line-height: 22px;
-    margin-bottom: 60px;
-    color: #919191;
+
+.btn-secondary {
+  border-color: var(--border);
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.04);
 }
-footer.footer .top-footer .about-us ul li a {
-    width:35px;
-    height: 35px;
-    line-height: 35px;
-    background-color: #333333;
-    color: #fff;
-    text-align: center;
-    border-radius: 2px;
-    transition: in 0.5s ease;
+
+.section-title {
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  margin-bottom: 1.2rem;
+}
+
+.section-title.small {
+  font-size: 1.4rem;
+}
+
+.section-description {
+  color: var(--muted);
+  max-width: 900px;
+}
+
+.skills-grid,
+.projects-grid,
+.contact-grid,
+.two-col {
+  display: grid;
+  gap: 1rem;
+}
+
+.skills-grid {
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+}
+
+.projects-grid {
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+}
+
+.contact-grid,
+.two-col {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.card,
+.project-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1.2rem;
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.card:hover,
+.project-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(124, 139, 255, 0.6);
+}
+
+.card h4,
+.project-card h4 {
+  margin-bottom: 0.6rem;
+}
+
+.card ul {
+  list-style: none;
+  color: var(--muted);
+  display: grid;
+  gap: 0.35rem;
+}
+
+.project-card p {
+  color: var(--muted);
+  margin-bottom: 0.9rem;
+}
+
+.project-card a {
+  color: var(--accent-2);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.contact-form {
+  display: grid;
+  gap: 0.6rem;
+}
+
+input,
+textarea {
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text);
+  padding: 0.7rem 0.8rem;
+  font: inherit;
+}
+
+input:focus,
+textarea:focus {
+  outline: 1px solid var(--accent);
+  border-color: var(--accent);
+}
+
+.form-status {
+  min-height: 1.2rem;
+  color: var(--accent-2);
+  font-size: 0.95rem;
+}
+
+.footer {
+  border-top: 1px solid var(--border);
+  padding: 1.2rem 0;
+  color: var(--muted);
+  text-align: center;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 820px) {
+  .nav-toggle {
     display: block;
+  }
 
-}
-footer.footer .top-footer .about-us ul a:hover{
-    background-color: #16aeca;
-    color: #fff;
-}
- footer.footer ul.contact-list{
-    list-style: none;
-    padding: 0;
- }
- footer.footer  .top-footer .contact-list li{
-    font-size: 18px;
-    color: #919191;
-    margin-bottom: 35px;
- }
- footer.footer .top-footer ul.contact-list li i {
-    width: 35px;
-    height: 35px;
-    line-height: 35px;
-    text-align: center;
-    background-color: #282828;
-    color: #acacac;
-    border-radius: 2px;
-    margin-left: 15px;
-}
-footer.footer .copyright{
-    background-color: #111111;
-    padding: 30px 0;
-}
-footer.footer .copyright p{
-    color: #acacac;
-    font-size:15px;
-    text-align: center;
-}
-@media (max-width:992px){
-    section.services .card {
-        padding: 21px;
-        height: 420px;
+  .nav-links {
+    position: absolute;
+    top: 72px;
+    right: 4%;
+    width: min(260px, 92%);
+    flex-direction: column;
+    background: #0f1526;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 0.9rem;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(-10px);
+    transition: 0.25s ease;
+  }
 
-    }
-    section.services .services-title h3 {
-        font-size: 20px;
-        margin-bottom: 15px;
-    }
-    section.services .card .card-block p {
-        opacity:1;
-    }
-    section.services .card .card-img {
-        margin-bottom: 35px;
-    }
-    section.contacts .map iframe {
-        width: 100%;
-    }
-    section.contacts .contact-form {
-        width: 80%;
-}
-}
-@media(max-width:768px){
-    section.gallery .gallery-work .gallery-overlay {
-        margin-top: -170vh;
-    }
-
-    section.gallery .gallery-work .gallery-overlay .overlay-img {
-        display: none;
-    }
-
-
-
-
-    section.contacts .map{
-        margin-bottom: 30px;
-    }
-}
-@media (max-width: 576px) {
-    header .overlay .carousel button {
-        display: none;
-    }
-
+  .nav-links.open {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
 }

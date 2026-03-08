@@ -1,541 +1,154 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.rtl.min.css" integrity="sha384-+4j30LffJ4tgIMrq9CwHvn0NjEvmuDCOfk6Rpg2xg7zgOxWWtLtozDEEVvBPgHqE" crossorigin="anonymous">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css" integrity="sha512-1sCRPdkRXhBV2PBLUdRb4tMg1w2YPf37qatUFeS7zlBy7jJI8Lf4VHwWfZZfpXtYSLy85pkm9GaYVYMfw5BC1A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <title>صفحة شركة</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nada Mohamed Adem | Front-End Developer</title>
+  <meta name="description" content="Professional front-end developer portfolio for Nada Mohamed Adem." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
-<body data-bs-spy="scroll" data-bs-target="#navbar">
-    <nav class="navbar navbar-expand-lg fixed-top " id="navbar"> 
-        <div class="container">
-          <a class="navbar-brand" href="#">
-            <img src="image/logo.png.png" alt="">
-          </a>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-            <i class="fa fa-bars"></i>
-          </button>
-          <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-              <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#">خدمات الشركة</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#services">المشاريع السابقة</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#gallery">احصائيات الشركة</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#statistics">تواصل معنا</a>
-              </li>
-              </li>
+<body>
+  <header class="header" id="home">
+    <nav class="nav container">
+      <a href="#home" class="logo">Nada<span>.</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section">
+      <div class="container hero-content reveal">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1>Nada Mohamed Adem</h1>
+        <h2>Front-End Developer</h2>
+        <p class="hero-text">
+          Passionate front-end developer creating responsive and visually appealing websites using modern web technologies.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a class="btn btn-secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container reveal">
+        <h3 class="section-title">About Me</h3>
+        <p class="section-description">
+          I am a dedicated front-end developer with a strong passion for building high-quality, responsive websites that combine clean code with exceptional user experience. I enjoy transforming ideas into polished interfaces, with a focus on modern UI design, accessibility, and performance optimization. I thrive in collaborative environments where strong communication, teamwork, and shared creativity lead to impactful digital products.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container reveal">
+        <h3 class="section-title">Skills</h3>
+        <div class="skills-grid">
+          <article class="card">
+            <h4>Technical Skills</h4>
+            <ul>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
             </ul>
-          </div>
-        </div>
-      </nav>
-<header>
-    <div class="overlay">
-        <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
-            <div class="carousel-inner">
-              <div class="carousel-item active">
-               <div class="carousel-content">
-                <h2>وكالتنا متخصصة فى برمجة وتصميم المواقع الألكترونية وتطبيقات الموبايل</h2>
-                <a href="#gallery">تصفح أعمالنا</a>
-               </div>
-              </div>
-              <div class="carousel-item">
-              <div class="carousel-content">
-                <h2>وكالتنا متخصصة فى برمجة وتصميم المواقع الألكترونية وتطبيقات الموبايل</h2>
-                <a href="#contacts">تواصل معنا</a>
-              </div>
-              </div>
-            </div>
-            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
-                <i class="fas fa-angle-right"></i>
-            </button>
-            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
-                <i class="fas fa-angle-left"></i>
-            </button>
-          </div>
-    </div>
-</header>
-<main>
-
-<section class="services" id="services">
-<div class="services-title text-center">
-  <h3>خدمات الشركة</h3>
-  <div class="container">
-    <div class="row">
-      <div class="col-md-4">
-        <div class="card text-center">
-          <div class="card-img">
-            <img src="image/feature1.png" alt="feature">
-          </div>
-            <div class="card-block">
-              <h4>برمجة المواقع اللألكترونية</h4>
-              <p>
-                هناك حقيقة مثبتة منذ زمن طويل وهي أن المحتوى المقروء لصفحة ما سيلهي القارئ عن التركيز على الشكل
-                الخارجي للنص أو شكل توضع الفقرات
-              </p>
-            </div>
-        </div>
-      </div>
-      <div class="col-md-4">
-       <div class="card text-center">
-        <div class="card-img">
-        <img src="image/feature2.png" alt="feature">
-        </div>
-        <div class="card-block">
-          <h4>برمجة المواقع اللألكترونية</h4>
-          <p>
-            هناك حقيقة مثبتة منذ زمن طويل وهي أن المحتوى المقروء لصفحة ما سيلهي القارئ عن التركيز على الشكل
-            الخارجي للنص أو شكل توضع الفقرات
-          </p>
-         
-        </div>
-       </div>
-      </div>
-      <div class="col-md-4">
-      <div class="card  text-center">
-        <div class="card-img">
-          <img src="image/feature3.png" alt="feature">
-        </div>
-        <div class="card-block">
-          <h4>إنتاج ومونتاج الفديو</h4>
-                  <p>
-                    هناك حقيقة مثبتة منذ زمن طويل وهي أن المحتوى المقروء لصفحة ما سيلهي القارئ عن التركيز على الشكل
-                    الخارجي للنص أو شكل توضع الفقرات
-                  </p>
-        </div>
-      </div>
-      </div>
-    </div>
-  </div>
-</div>
-</section>
-<section class="gallery" id="gallery">
-<div class="gallery-title text-center">
-  <h3>أعمال الشركة</h3>
-</div>
-<div class="gallery-work">
-<div class="row g-0">
-  <div class="col-sm-6 col-md-3">
-      <a href="#img1" class="gallery-link">
-        <img src="image/gallery/1.jpg" alt="">
-        <div class="gallery-hover">
-          <i class="fas fa-search-plus"></i>
-        </div>
-      </a>
-      <div class="gallery-overlay" id="img1">
-        <div class="row">
-        <div class="col-md-6">
-          <div class="overlay-img">
-            <img src="image/gallery/1.jpg" alt="">
-          </div>
-          <div class="col-md-6">
-            <div class="overlay-text">
-              <h4>تصميم فيديو لمؤسسة الابداع لتطوير وتصميم الويب</h4>
-          </div>
-        </div>
-            <ul class="list-inline">
-              <li class="list-inline-item"><i class="fas fa-tags"></i></li>
-              <li class="list-inline-item"><a href="">After Effect, </a></li>
-              <li class="list-inline-item"><a href="">Video Editing, </a></li>
-              <li class="list-inline-item"><a href="">Photoshop</a></li>
-             </ul>
-             <p>
-              أن المحتوى المقروء لصفحة ما سيلهي القارئ عن التركيز على الشكل
-                          الخارجي للنص أو شكل توضع الفقرات  
-             </p>
-             <a href="" class="btn">زيارة المشروع</a>
-             <a href="#page" class="close">X</a>
-          </div>
-        </div>
-      </div>
-  </div>
-   <div class="col-sm-6 col-md-3">
-     <a href="#img2" class="gallery-link">
-      <img src="image/gallery/2.jpg" alt="">
-      <div class="gallery-hover">
-        <i class="fas fa-search-plus"></i>
-      </div>
-     </a>
-     <div class="gallery-overlay" id="img2">
-      <div class="row">
-        <div class="col-md-6">
-       <div class="overlay-img"> 
-        <img src="image/gallery/2.jpg">
-       </div>
-      </div>
-        <div class="col-md-6">
-          <div class="overlay-text">
-            <h4>تصميم فيديو لمؤسسة الابداع لتطوير وتصميم الويب</h4>
-            <ul class="list-inline">
-              <li class="list-inline-item"><i class="fas fa-tags"></i></li>
-              <li class="list-inline-item"><a href="">After Effect,</a></li>
-              <li class="list-inline-item"><a href="">Video Editing,  </a></li>
-              <li class="list-inline-item"><a href="">Photoshop</a></li>
+          </article>
+          <article class="card">
+            <h4>Professional Skills</h4>
+            <ul>
+              <li>Problem Solving</li>
+              <li>Communication</li>
+              <li>Teamwork</li>
+              <li>Critical Thinking</li>
+              <li>Adaptability</li>
+              <li>Attention to Detail</li>
             </ul>
-            <p>
-              هناك حقيقة مثبتة منذ زمن طويل وهي أن المحتوى المقروء لصفحة ما سيلهي القارئ عن التركيز على الشكل
-              الخارجي للنص أو شكل توضع الفقرات                
-            </p>
-            <a href="#" class="btn">زيارة المشروع</a>
-            <a href="#page" class="close">X</a>
-          </div>
-        </div>
-      </div>
-
-     </div>
-   </div>
-   <div class="col-sm-6 col-md-3">
-    <a href="#img3" class="gallery-link">
-      <img src="image/gallery/3.jpg" alt="">
-      <div class="gallery-hover">
-        <i class="fas fa-search-plus"></i>
-      </div>
-    </a>
-    <div class="gallery-overlay" id="img3">
-      <div class="row">
-        <div class="col-md-6">
-       <div class="overlay-img"> 
-        <img src="image/gallery/3.jpg">
-       </div>
-      </div>
-        <div class="col-md-6">
-          <div class="overlay-text">
-            <h4>تصميم فيديو لمؤسسة الابداع لتطوير وتصميم الويب</h4>
-            <ul class="list-inline">
-              <li class="list-inline-item"><i class="fas fa-tags"></i></li>
-              <li class="list-inline-item"><a href="">After Effect,</a></li>
-              <li class="list-inline-item"><a href="">Video Editing,  </a></li>
-              <li class="list-inline-item"><a href="">Photoshop</a></li>
+          </article>
+          <article class="card">
+            <h4>Tools</h4>
+            <ul>
+              <li>MS Excel</li>
+              <li>MS Word</li>
+              <li>PowerPoint</li>
             </ul>
-            <p>
-              هناك حقيقة مثبتة منذ زمن طويل وهي أن المحتوى المقروء لصفحة ما سيلهي القارئ عن التركيز على الشكل
-              الخارجي للنص أو شكل توضع الفقرات                
-            </p>
-            <a href="#" class="btn">زيارة المشروع</a>
-            <a href="#page" class="close">X</a>
-          </div>
+          </article>
         </div>
       </div>
+    </section>
 
-     </div>
-   </div>
-   <div class="col-sm-6 col-md-3">
-    <a href="#img4" class="gallery-link">
-      <img src="image/gallery/4.jpg" alt="">
-      <div class="gallery-hover">
-        <i class="fas fa-search-plus"></i>
-      </div>
-    </a>
-    <div class="gallery-overlay" id="img4">
-      <div class="row">
-        <div class="col-md-6">
-       <div class="overlay-img"> 
-        <img src="image/gallery/4.jpg">
-       </div>
-      </div>
-        <div class="col-md-6">
-          <div class="overlay-text">
-            <h4>تصميم فيديو لمؤسسة الابداع لتطوير وتصميم الويب</h4>
-            <ul class="list-inline">
-              <li class="list-inline-item"><i class="fas fa-tags"></i></li>
-              <li class="list-inline-item"><a href="">After Effect,</a></li>
-              <li class="list-inline-item"><a href="">Video Editing,  </a></li>
-              <li class="list-inline-item"><a href="">Photoshop</a></li>
-            </ul>
-            <p>
-              هناك حقيقة مثبتة منذ زمن طويل وهي أن المحتوى المقروء لصفحة ما سيلهي القارئ عن التركيز على الشكل
-              الخارجي للنص أو شكل توضع الفقرات                
-            </p>
-            <a href="#" class="btn">زيارة المشروع</a>
-            <a href="#page" class="close">X</a>
-          </div>
+    <section class="section" id="projects">
+      <div class="container reveal">
+        <h3 class="section-title">Projects</h3>
+        <div class="projects-grid">
+          <article class="project-card"><h4>Product Website</h4><p>Modern product-focused landing page with conversion-driven UI.</p><a href="#" target="_blank" rel="noopener">Live Demo</a></article>
+          <article class="project-card"><h4>Agency Website</h4><p>Professional agency website featuring services, team, and client proof.</p><a href="#" target="_blank" rel="noopener">Live Demo</a></article>
+          <article class="project-card"><h4>Mobile App Website</h4><p>Responsive showcase site designed to present app features and downloads.</p><a href="#" target="_blank" rel="noopener">Live Demo</a></article>
+          <article class="project-card"><h4>Portfolio Website</h4><p>Personal brand website highlighting skills, projects, and achievements.</p><a href="#" target="_blank" rel="noopener">Live Demo</a></article>
+          <article class="project-card"><h4>Application Launch Website</h4><p>Pre-launch marketing page with countdown and feature highlights.</p><a href="#" target="_blank" rel="noopener">Live Demo</a></article>
+          <article class="project-card"><h4>Online Store Website</h4><p>E-commerce style interface focused on usability and product discovery.</p><a href="#" target="_blank" rel="noopener">Live Demo</a></article>
+          <article class="project-card"><h4>YouTube Website</h4><p>Video platform-inspired interface with clean layout and content cards.</p><a href="#" target="_blank" rel="noopener">Live Demo</a></article>
+          <article class="project-card"><h4>Company Website</h4><p>Corporate website with structured sections for trust and clarity.</p><a href="#" target="_blank" rel="noopener">Live Demo</a></article>
         </div>
       </div>
+    </section>
 
-     </div>
-   </div>
-   <div class="col-sm-6 col-md-3" >
-    <a href="#img5" class="gallery-link">
-      <img src="image/gallery/5.jpg" alt="">
-      <div class="gallery-hover">
-        <i class="fas fa-search-plus"></i>
-      </div>
-    </a>
-    <div class="gallery-overlay" id="img5">
-      <div class="row">
-        <div class="col-md-6">
-       <div class="overlay-img"> 
-        <img src="image/gallery/5.jpg">
-       </div>
-      </div>
-        <div class="col-md-6">
-          <div class="overlay-text">
-            <h4>تصميم فيديو لمؤسسة الابداع لتطوير وتصميم الويب</h4>
-            <ul class="list-inline">
-              <li class="list-inline-item"><i class="fas fa-tags"></i></li>
-              <li class="list-inline-item"><a href="">After Effect,</a></li>
-              <li class="list-inline-item"><a href="">Video Editing,  </a></li>
-              <li class="list-inline-item"><a href="">Photoshop</a></li>
-            </ul>
-            <p>
-              هناك حقيقة مثبتة منذ زمن طويل وهي أن المحتوى المقروء لصفحة ما سيلهي القارئ عن التركيز على الشكل
-              الخارجي للنص أو شكل توضع الفقرات                
-            </p>
-            <a href="#page" class="btn">زيارة المشروع</a>
-            <a href="#page" class="close">X</a>
-          </div>
+    <section class="section" id="education">
+      <div class="container reveal two-col">
+        <div class="card">
+          <h3 class="section-title small">Education</h3>
+          <p><strong>Bachelor’s Degree in Computer Science</strong></p>
+          <p>University of the People</p>
+          <p>Jeddah, Saudi Arabia</p>
+        </div>
+        <div class="card" id="languages">
+          <h3 class="section-title small">Languages</h3>
+          <p>Arabic</p>
+          <p>English</p>
         </div>
       </div>
+    </section>
 
-     </div>
-   </div>
-   <div class="col-sm-6 col-md-3" >
-    <a href="#img6" class="gallery-link">
-      <img src="image/gallery/6.jpg" alt="">
-      <div class="gallery-hover">
-        <i class="fas fa-search-plus"></i>
-      </div>
-    </a>
-    <div class="gallery-overlay" id="img6">
-      <div class="row">
-        <div class="col-md-6">
-       <div class="overlay-img"> 
-        <img src="image/gallery/6.jpg">
-       </div>
-      </div>
-        <div class="col-md-6">
-          <div class="overlay-text">
-            <h4>تصميم فيديو لمؤسسة الابداع لتطوير وتصميم الويب</h4>
-            <ul class="list-inline">
-              <li class="list-inline-item"><i class="fas fa-tags"></i></li>
-              <li class="list-inline-item"><a href="">After Effect,</a></li>
-              <li class="list-inline-item"><a href="">Video Editing,  </a></li>
-              <li class="list-inline-item"><a href="">Photoshop</a></li>
-            </ul>
-            <p>
-              هناك حقيقة مثبتة منذ زمن طويل وهي أن المحتوى المقروء لصفحة ما سيلهي القارئ عن التركيز على الشكل
-              الخارجي للنص أو شكل توضع الفقرات                
-            </p>
-            <a href="#page" class="btn">زيارة المشروع</a>
-            <a href="#page" class="close">X</a>
+    <section class="section" id="contact">
+      <div class="container reveal">
+        <h3 class="section-title">Contact</h3>
+        <div class="contact-grid">
+          <div class="card">
+            <p><strong>Email:</strong> nada.adem@email.com</p>
+            <p><strong>Phone:</strong> +966 5X XXX XXXX</p>
           </div>
+          <form class="card contact-form" id="contactForm" novalidate>
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required />
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required />
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p class="form-status" id="formStatus" aria-live="polite"></p>
+          </form>
         </div>
       </div>
+    </section>
+  </main>
 
-     </div>
-   </div>
-   <div class="col-sm-6 col-md-3" >
-    <a href="#img7" class="gallery-link">
-      <img src="image/gallery/7.jpg" alt="">
-      <div class="gallery-hover">
-        <i class="fas fa-search-plus"></i>
-      </div>
-    </a>
-    <div class="gallery-overlay" id="img7">
-      <div class="row">
-        <div class="col-md-6">
-       <div class="overlay-img"> 
-        <img src="image/gallery/7.jpg">
-       </div>
-      </div>
-        <div class="col-md-6">
-          <div class="overlay-text">
-            <h4>تصميم فيديو لمؤسسة الابداع لتطوير وتصميم الويب</h4>
-            <ul class="list-inline">
-              <li class="list-inline-item"><i class="fas fa-tags"></i></li>
-              <li class="list-inline-item"><a href="">After Effect,</a></li>
-              <li class="list-inline-item"><a href="">Video Editing,  </a></li>
-              <li class="list-inline-item"><a href="">Photoshop</a></li>
-            </ul>
-            <p>
-              هناك حقيقة مثبتة منذ زمن طويل وهي أن المحتوى المقروء لصفحة ما سيلهي القارئ عن التركيز على الشكل
-              الخارجي للنص أو شكل توضع الفقرات                
-            </p>
-            <a href="#page" class="btn">زيارة المشروع</a>
-            <a href="#page" class="close">X</a>
-          </div>
-        </div>
-      </div>
-
-     </div>
-   </div>
-   <div class="col-sm-6 col-md-3" >
-    <a href="#img8" class="gallery-link">
-      <img src="image/gallery/8.jpg" alt="">
-      <div class="gallery-hover">
-        <i class="fas fa-search-plus"></i>
-      </div>
-    </a>
-    <div class="gallery-overlay" id="img8">
-      <div class="row">
-        <div class="col-md-6">
-       <div class="overlay-img"> 
-        <img src="image/gallery/8.jpg">
-       </div>
-      </div>
-        <div class="col-md-6">
-          <div class="overlay-text">
-            <h4>تصميم فيديو لمؤسسة الابداع لتطوير وتصميم الويب</h4>
-            <ul class="list-inline">
-              <li class="list-inline-item"><i class="fas fa-tags"></i></li>
-              <li class="list-inline-item"><a href="">After Effect,</a></li>
-              <li class="list-inline-item"><a href="">Video Editing,  </a></li>
-              <li class="list-inline-item"><a href="">Photoshop</a></li>
-            </ul>
-            <p>
-              هناك حقيقة مثبتة منذ زمن طويل وهي أن المحتوى المقروء لصفحة ما سيلهي القارئ عن التركيز على الشكل
-              الخارجي للنص أو شكل توضع الفقرات                
-            </p>
-            <a href="#page" class="btn">زيارة المشروع</a>
-            <a href="#page" class="close">X</a>
-          </div>
-        </div>
-      </div>
-
-     </div>
-   </div>
-
-
-</div>
-</section>
-<section class="statistics" id="statistics">
-  <div class="overlayer text-center">
+  <footer class="footer">
     <div class="container">
-      <div class="row">
-        <div class="col-sm-6 col-md-3">
-          <img src="image/icon1.png" alt="">
-          <div class="count" id="website-count">
-         
-          </div>
-          <span class="counter">موقع الالكتروني</span>
-        </div>
-        <div class="col-sm-6 col-md-3">
-          <img src="image/icon2.png" alt="">
-          <div class="count" id="app-count">
-         
-          </div>
-          <span class="counter">تطبيق موبايل</span>
-        </div>
-        <div class="col-sm-6 col-md-3">
-          <img src="image/icon3.png" alt="">
-        <div class="count" id="user-count">
-        </div>
-        <span class="counter">مستخدم</span>
-      </div>
-      <div class="col-sm-6 col-md-3">
-        <img src="image/icon4.png" alt="">
-        <div class="count" id="video-count">
-          
-        </div>
-        <span class="counter">فيديو مونتاج</span>
-      </div>
-      </div>
+      <p>© <span id="year"></span> Nada Mohamed Adem. All rights reserved.</p>
     </div>
-    
-  </div>
-</section>
-<section class="contacts" id="contacts">
-  <div class="container">
-    <div class="row">
-      <div class="col-md-6">
-      <div class="map">
-        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d14497.734990527371!2d46.676561!3d24.711985!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x37737eab160a212!2sKingdom%20Centre!5e0!3m2!1sen!2str!4v1661629654522!5m2!1sen!2str" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-      </div>
-      </div>
-      <div class="col-md-6">
-        <div class="contact-addresses">
-          <h4>عنوان الشركة</h4>
-          <ul>
-            <li><i class="fa-solid fa-location-dot"></i>
-              <address>مركز المملكة، طريق الملك فهد، الرياض، المملكة العربية السعودية</address>
-            </li>
-            <li><i class="fa-solid fa-location-dot"></i>
-              <address>
-                طريق الملك فهد، حي الصحافة، الرياض، المملكة العربية السعودية
-              </address> </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    <div class="contact-text text-center">
-      <h3>تواصل معنا</h3>
-    </div>
-   <form class="contact-form row  needs-validation" novalidate>
-  <div class="col-md-6 mb-3">
-    <input type="text"placeholder="الاسم" class="form-control" required>
-    <div class="invalid-feedback">
-      عذرًا يرجى ادخال الاسم
-    </div>
-  </div>
-<div class="col-md-6 mb-3">
-  <input type="email"placeholder="البريد الالكتروني"class="form-control" required>
-  <div class="invalid-feedback">
-   عذرًا يرجى ادخال البريد الإلكتروني
-  </div>
-</div>
-   <div class="col-12 mb-3">
-     <textarea placeholder="الرسالة"class="form-control" required></textarea>
-    <div class="invalid-feedback">
-     عذرًا يرجى ادخال الرسالة
-   </div>
-</div> 
-  <button type="submit"class=form-control>ارسال</button>
-   </form>
-    </div>
-</section>
-</main>
-<footer class="footer">
-  <div class="top-footer">
- <div class="container">
-  <div class="row">
-    <div class="col-md-6">
-      <div class="about-us">
-        <h5>عن الشركة</h5>
-        <p>هناك حقيقة مثبتة منذ زمن طويل وهي أن المحتوى المقروء لصفحة ما سيلهي القارئ عن التركيز على الشكل الخارجي
-          للنص أو شكل توضع الفقرات
-       </p>
-      <ul class="list-inline">
-      <li class="list-inline-item"><a href=""><i class="fab fa-facebook-f"></i></a></li>
-      <li class="list-inline-item"><a href=""><i class="fab fa-pinterest"></i></a></li>
-      <li class="list-inline-item"><a href=""><i class="fab fa-google-plus-g"></i></a></li>
-      <li class="list-inline-item"><a href=""><i class="fab fa-twitter"></i></a></li>
-      <li class="list-inline-item"><a href=""><i class="fab fa-linkedin-in"></i></a></li>
-    </ul>
-    </div>
-    </div>
-    <div class="col-md-6">
-      <div class="contact">
-        <h5>الاتصال بشركة</h5>
-        <ul class="contact-list">
-          <li><i class="fas fa-map-marker-alt"></i>
-            مركز المملكة، المملكة العربية السعودية</li>
-            <li><i class=" fas fa-phone"></i>
-              012 3456 7890
-          </li>
-          <li ><i class="fas fa-envelope"></i>email@example.com</li>
-        </ul>
-      </div>
-    </div>
-  </div>
- </div>
-  </div>
-  <div class="copyright">
-<p>جميع الحقوق محفوظة <span id="fullYear"></span></p>
-  </div>
+  </footer>
 
-
-</footer>
-
-
-<script src="	https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js"></script>
-<script src="asset/count up/countUp.min.js"></script>
-<script src="js/index.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
